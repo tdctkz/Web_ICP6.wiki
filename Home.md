@@ -32,7 +32,9 @@ Note: You must use Angular (not the AngularJS)
 [search-recipe.component.ts](https://github.com/tdctkz/Web_ICP6/blob/main/sources/src/app/search-recipe/search-recipe.component.ts)
 
 ## Output
-
+Home page
 ![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output1.png)
+Search recipe page
 ![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output2.png)
+Search result page
 ![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output3.png)
