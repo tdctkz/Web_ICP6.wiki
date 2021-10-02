@@ -21,7 +21,7 @@ Note: You must use Angular (not the AngularJS)
 
 * To get information from the Foursquare and EDAMAM API's, I used the source code and written logic in the angular file. I also modified my HTML code and CSS for the application.
 
-## Source code
+## [Sources code](https://github.com/tdctkz/Web_ICP6/tree/main/sources) 
 
 [search-recipe.component.css](https://github.com/tdctkz/Web_ICP6/blob/main/sources/src/app/search-recipe/search-recipe.component.css)
 
@@ -33,8 +33,13 @@ Note: You must use Angular (not the AngularJS)
 
 ## Output
 Home page
+
 ![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output1.png)
+
 Search recipe page
+
 ![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output2.png)
+
 Search result page
+
 ![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output3.png)
