@@ -7,6 +7,9 @@ If possible, combine both the APIs in a single application. (Given starter code 
 Note: You must use Angular (not the AngularJS)
 
 ***
+### GitHub link: [https://github.com/tdctkz/Web_ICP6](https://github.com/tdctkz/Web_ICP6)
+
+***
 
 * I initially created accounts in both the Foursquare API and EDAMAM API and created IDs and keys for each set of APIs.
 
@@ -27,3 +30,9 @@ Note: You must use Angular (not the AngularJS)
 [search-recipe.component.spec.ts](https://github.com/tdctkz/Web_ICP6/blob/main/sources/src/app/search-recipe/search-recipe.component.spec.ts)
 
 [search-recipe.component.ts](https://github.com/tdctkz/Web_ICP6/blob/main/sources/src/app/search-recipe/search-recipe.component.ts)
+
+## Output
+
+![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output1.png)
+![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output2.png)
+![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output3.png)
