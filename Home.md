@@ -31,7 +31,7 @@ Note: You must use Angular (not the AngularJS)
 
 [search-recipe.component.ts](https://github.com/tdctkz/Web_ICP6/blob/main/sources/src/app/search-recipe/search-recipe.component.ts)
 
-## Output
+## [Output](https://github.com/tdctkz/Web_ICP6/tree/main/documents) 
 Home page
 
 ![](https://github.com/tdctkz/Web_ICP6/blob/main/documents/output1.png)
