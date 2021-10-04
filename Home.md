@@ -11,7 +11,7 @@ Note: You must use Angular (not the AngularJS)
 
 ***
 
-* I initially created accounts in both the Foursquare API and EDAMAM API and created IDs and keys for each set of APIs.
+* I initially created the accounts in both the Foursquare API and EDAMAM API and created IDs and keys for each set of APIs.
 
 * Foursquare API is used to retrieve a list of venues near the current location that match the search term.
 
